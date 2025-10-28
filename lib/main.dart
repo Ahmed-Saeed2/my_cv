@@ -23,7 +23,6 @@ class MyPage extends StatelessWidget {
       body: SingleChildScrollView(
         child: Column(
           children: [
-            // ======= القسم العلوي =======
             Container(
               width: double.infinity,
               color: Colors.lightBlue,
@@ -52,7 +51,6 @@ class MyPage extends StatelessWidget {
               ),
             ),
 
-            // ======= معلومات الاتصال =======
             Padding(
               padding: const EdgeInsets.all(16.0),
               child: Card(
@@ -84,7 +82,6 @@ class MyPage extends StatelessWidget {
               ),
             ),
 
-            // ======= المهارات =======
             Padding(
               padding: const EdgeInsets.all(16.0),
               child: Card(
@@ -111,7 +108,6 @@ class MyPage extends StatelessWidget {
               ),
             ),
 
-            // ======= الاهتمامات =======
             Padding(
               padding: const EdgeInsets.all(16.0),
               child: Card(
@@ -145,7 +141,6 @@ class MyPage extends StatelessWidget {
   }
 }
 
-// ======= عناصر مخصصة للعرض =======
 class SkillItem extends StatelessWidget {
   final String skill;
   const SkillItem(this.skill);
